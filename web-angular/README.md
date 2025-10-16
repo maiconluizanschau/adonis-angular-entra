@@ -1,5 +1,5 @@
 # Web (Angular) — MSAL + Chamada à API
-Este exemplo mostra como configurar MSAL no Angular para solicitar o escopo da API
+Mostra como configurar MSAL no Angular para solicitar o escopo da API
 e anexar o token automaticamente nas chamadas para `http://localhost:3333/api/v1/*`.
 
 ## Passos
