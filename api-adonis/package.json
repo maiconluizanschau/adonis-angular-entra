@@ -1,0 +1,21 @@
+{
+  "name": "api-adonis",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node --watch ./bin/server.js",
+    "start": "node ./bin/server.js"
+  },
+  "dependencies": {
+    "@adonisjs/core": "^6.2.0",
+    "jwks-rsa": "^3.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "helmet": "^7.1.0",
+    "cors": "^2.8.5",
+    "express-rate-limit": "^7.1.0"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.6"
+  }
+}

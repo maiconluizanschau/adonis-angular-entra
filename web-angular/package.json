@@ -1,0 +1,12 @@
+{
+  "name": "web-angular",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "echo 'Use ng serve (projeto Angular real)' && exit 0"
+  },
+  "dependencies": {
+    "@azure/msal-browser": "^3.12.1",
+    "@azure/msal-angular": "^3.0.11"
+  }
+}
